@@ -1,0 +1,807 @@
+{
+ "bin_m": 0.1,
+ "vueltas": 108,
+ "mapa": [
+  0.19,
+  0.19,
+  0.16,
+  0.16,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.22,
+  0.22,
+  0.22,
+  0.22,
+  0.22,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.21,
+  0.21,
+  0.21,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.2,
+  0.2,
+  0.2,
+  0.2,
+  0.2,
+  0.22,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.24,
+  0.13
+ ],
+ "historia": [
+  {
+   "vuelta": 1,
+   "hora": "17:22:50",
+   "completa": true,
+   "cambios": "mapa inicial",
+   "vd_promedio_mapa": 0.186
+  },
+  {
+   "vuelta": 2,
+   "hora": "17:23:12",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.1922
+  },
+  {
+   "vuelta": 3,
+   "hora": "17:24:34",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.1985
+  },
+  {
+   "vuelta": 4,
+   "hora": "17:24:55",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2083
+  },
+  {
+   "vuelta": 5,
+   "hora": "17:25:01",
+   "completa": false,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.205
+  },
+  {
+   "vuelta": 6,
+   "hora": "17:28:50",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2102
+  },
+  {
+   "vuelta": 7,
+   "hora": "17:30:18",
+   "completa": true,
+   "cambios": "5 tramos con apuros",
+   "vd_promedio_mapa": 0.207
+  },
+  {
+   "vuelta": 8,
+   "hora": "17:31:05",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2077
+  },
+  {
+   "vuelta": 9,
+   "hora": "17:31:26",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2103
+  },
+  {
+   "vuelta": 10,
+   "hora": "17:31:33",
+   "completa": false,
+   "cambios": "5 tramos con apuros",
+   "vd_promedio_mapa": 0.2052
+  },
+  {
+   "vuelta": 11,
+   "hora": "17:36:42",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.211
+  },
+  {
+   "vuelta": 12,
+   "hora": "17:37:04",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2163
+  },
+  {
+   "vuelta": 13,
+   "hora": "17:37:26",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2205
+  },
+  {
+   "vuelta": 14,
+   "hora": "17:37:47",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2247
+  },
+  {
+   "vuelta": 15,
+   "hora": "17:38:08",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2275
+  },
+  {
+   "vuelta": 16,
+   "hora": "17:38:29",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.23
+  },
+  {
+   "vuelta": 17,
+   "hora": "17:38:50",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2323
+  },
+  {
+   "vuelta": 18,
+   "hora": "17:39:07",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2312
+  },
+  {
+   "vuelta": 19,
+   "hora": "17:43:11",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2323
+  },
+  {
+   "vuelta": 20,
+   "hora": "17:43:31",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2335
+  },
+  {
+   "vuelta": 21,
+   "hora": "17:43:52",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2347
+  },
+  {
+   "vuelta": 22,
+   "hora": "17:44:13",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2358
+  },
+  {
+   "vuelta": 23,
+   "hora": "17:44:33",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.237
+  },
+  {
+   "vuelta": 24,
+   "hora": "17:44:54",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2381
+  },
+  {
+   "vuelta": 25,
+   "hora": "17:45:15",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 26,
+   "hora": "17:45:35",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 27,
+   "hora": "17:45:56",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 28,
+   "hora": "17:49:14",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 29,
+   "hora": "17:49:35",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 30,
+   "hora": "17:49:55",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.237
+  },
+  {
+   "vuelta": 31,
+   "hora": "17:50:15",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2381
+  },
+  {
+   "vuelta": 32,
+   "hora": "17:50:35",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 33,
+   "hora": "17:50:56",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 34,
+   "hora": "17:51:16",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 35,
+   "hora": "17:51:36",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 36,
+   "hora": "17:51:57",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 37,
+   "hora": "17:52:17",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2393
+  },
+  {
+   "vuelta": 38,
+   "hora": "18:20:04",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2347
+  },
+  {
+   "vuelta": 39,
+   "hora": "18:20:24",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.233
+  },
+  {
+   "vuelta": 40,
+   "hora": "18:20:44",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2333
+  },
+  {
+   "vuelta": 41,
+   "hora": "18:21:04",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2316
+  },
+  {
+   "vuelta": 42,
+   "hora": "18:21:24",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2319
+  },
+  {
+   "vuelta": 43,
+   "hora": "18:21:44",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2321
+  },
+  {
+   "vuelta": 44,
+   "hora": "18:22:04",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.233
+  },
+  {
+   "vuelta": 45,
+   "hora": "18:22:24",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2321
+  },
+  {
+   "vuelta": 46,
+   "hora": "18:24:26",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2323
+  },
+  {
+   "vuelta": 47,
+   "hora": "18:24:47",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2258
+  },
+  {
+   "vuelta": 48,
+   "hora": "18:25:07",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2272
+  },
+  {
+   "vuelta": 49,
+   "hora": "18:25:28",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2319
+  },
+  {
+   "vuelta": 50,
+   "hora": "18:25:48",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2356
+  },
+  {
+   "vuelta": 51,
+   "hora": "18:26:07",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2323
+  },
+  {
+   "vuelta": 52,
+   "hora": "18:26:28",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2323
+  },
+  {
+   "vuelta": 53,
+   "hora": "18:56:56",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2323
+  },
+  {
+   "vuelta": 54,
+   "hora": "18:57:17",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2288
+  },
+  {
+   "vuelta": 55,
+   "hora": "18:57:37",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2288
+  },
+  {
+   "vuelta": 56,
+   "hora": "18:57:58",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2323
+  },
+  {
+   "vuelta": 57,
+   "hora": "18:58:49",
+   "completa": true,
+   "cambios": "5 tramos con apuros",
+   "vd_promedio_mapa": 0.2305
+  },
+  {
+   "vuelta": 58,
+   "hora": "18:59:09",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2349
+  },
+  {
+   "vuelta": 59,
+   "hora": "18:59:29",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2307
+  },
+  {
+   "vuelta": 60,
+   "hora": "18:59:50",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2333
+  },
+  {
+   "vuelta": 61,
+   "hora": "19:00:37",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2358
+  },
+  {
+   "vuelta": 62,
+   "hora": "19:00:58",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2288
+  },
+  {
+   "vuelta": 63,
+   "hora": "19:01:18",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2288
+  },
+  {
+   "vuelta": 64,
+   "hora": "19:01:38",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.23
+  },
+  {
+   "vuelta": 65,
+   "hora": "19:01:58",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2272
+  },
+  {
+   "vuelta": 66,
+   "hora": "19:08:16",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2321
+  },
+  {
+   "vuelta": 67,
+   "hora": "19:08:36",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2335
+  },
+  {
+   "vuelta": 68,
+   "hora": "19:08:55",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2307
+  },
+  {
+   "vuelta": 69,
+   "hora": "19:09:45",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2344
+  },
+  {
+   "vuelta": 70,
+   "hora": "19:10:06",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2328
+  },
+  {
+   "vuelta": 71,
+   "hora": "19:10:26",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2312
+  },
+  {
+   "vuelta": 72,
+   "hora": "19:13:21",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2314
+  },
+  {
+   "vuelta": 73,
+   "hora": "19:13:40",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2277
+  },
+  {
+   "vuelta": 74,
+   "hora": "19:14:00",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2274
+  },
+  {
+   "vuelta": 75,
+   "hora": "19:14:20",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2314
+  },
+  {
+   "vuelta": 76,
+   "hora": "19:14:39",
+   "completa": true,
+   "cambios": "4 tramos con apuros",
+   "vd_promedio_mapa": 0.2272
+  },
+  {
+   "vuelta": 77,
+   "hora": "19:14:59",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2235
+  },
+  {
+   "vuelta": 78,
+   "hora": "19:15:19",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2281
+  },
+  {
+   "vuelta": 79,
+   "hora": "19:15:38",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2284
+  },
+  {
+   "vuelta": 80,
+   "hora": "19:18:03",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2228
+  },
+  {
+   "vuelta": 81,
+   "hora": "19:18:22",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2242
+  },
+  {
+   "vuelta": 82,
+   "hora": "19:18:42",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2214
+  },
+  {
+   "vuelta": 83,
+   "hora": "19:19:02",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 84,
+   "hora": "19:19:22",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2253
+  },
+  {
+   "vuelta": 85,
+   "hora": "19:19:41",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2286
+  },
+  {
+   "vuelta": 86,
+   "hora": "19:20:00",
+   "completa": true,
+   "cambios": "4 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 87,
+   "hora": "19:27:01",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 88,
+   "hora": "19:27:50",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 89,
+   "hora": "19:27:55",
+   "completa": false,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 90,
+   "hora": "19:29:03",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 91,
+   "hora": "19:29:20",
+   "completa": true,
+   "cambios": "7 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 92,
+   "hora": "19:29:39",
+   "completa": true,
+   "cambios": "9 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 93,
+   "hora": "19:29:57",
+   "completa": true,
+   "cambios": "6 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 94,
+   "hora": "19:30:04",
+   "completa": false,
+   "cambios": "13 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 95,
+   "hora": "19:35:36",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 96,
+   "hora": "19:35:55",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 97,
+   "hora": "19:36:14",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 98,
+   "hora": "19:36:33",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 99,
+   "hora": "19:36:53",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 100,
+   "hora": "19:37:11",
+   "completa": true,
+   "cambios": "5 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 101,
+   "hora": "19:41:49",
+   "completa": true,
+   "cambios": "3 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 102,
+   "hora": "19:42:08",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 103,
+   "hora": "19:42:27",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 104,
+   "hora": "19:42:46",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 105,
+   "hora": "19:43:05",
+   "completa": true,
+   "cambios": "2 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 106,
+   "hora": "19:43:25",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 107,
+   "hora": "19:43:44",
+   "completa": true,
+   "cambios": "0 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  },
+  {
+   "vuelta": 108,
+   "hora": "19:44:04",
+   "completa": true,
+   "cambios": "1 tramos con apuros",
+   "vd_promedio_mapa": 0.2219
+  }
+ ]
+}
